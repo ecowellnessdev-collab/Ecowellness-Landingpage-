@@ -4,20 +4,13 @@ import FadeReveal from "./FadeReveal";
 const socialLinks = [
   {
     name: "Facebook",
-    href: "#",
+    href: "https://www.facebook.com/people/ECO-Wellness-SPA/61592843806494/",
     path: "M13.5 9H15V6.5h-1.5C11.6 6.5 10.5 7.6 10.5 9.5V11H9v2.5h1.5V18H13v-4.5h1.9l.4-2.5H13v-1c0-.6.4-1 1-1z",
   },
   {
     name: "Instagram",
+    href: "https://www.instagram.com/ecowellness.spa?utm_source=ig_web_button_share_sheet&stkn=ZDNlZDc0MzIxNw==",
     path: "",
-  },
-  {
-    name: "YouTube",
-    path: "M9.5 8.5v7l6-3.5-6-3.5z",
-  },
-  {
-    name: "LinkedIn",
-    path: "M6 10h2v7H6v-7Zm1-3.3a1.3 1.3 0 1 1 0 2.6 1.3 1.3 0 0 1 0-2.6ZM11 10h1.9v1.3c.6-.9 1.6-1.5 2.8-1.5 2.1 0 3.3 1.4 3.3 4V17h-2v-3c0-1.4-.5-2.3-1.8-2.3-1 0-1.7.7-1.9 1.3-.1.2-.1.5-.1.8V17h-2v-7Z",
   },
 ];
 
@@ -95,7 +88,9 @@ export default function Contact() {
               {socialLinks.map((social) => (
                 <a
                   key={social.name}
-                  href={social.href || "#"}
+                  href={social.href}
+                  target="_blank"
+                  rel="noopener noreferrer"
                   aria-label={social.name}
                   className="flex h-9 w-9 items-center justify-center rounded-full border border-white/40 text-white transition-all duration-300 hover:scale-110 hover:border-[#e6bf6a] hover:text-[#e6bf6a] hover:shadow-[0_0_10px_rgba(230,191,106,0.5)]"
                 >
