@@ -28,7 +28,7 @@ export default function About() {
             </h2>
             <p className="mt-5 text-sm leading-relaxed text-white/80 md:text-base">
               Classical Ayurveda and contemporary therapeutic massage,
-              practised in one place on Emmanuel Road, Kathrikadavu. Every
+              practised in one place on Emmanuel Lane, Elamkulam, Kochi. Every
               visit opens with a conversation, every Ayurvedic guest is seen by
               a qualified doctor, and every treatment is matched to the person
               receiving it. Private rooms, fresh linen, warmed oils, senior

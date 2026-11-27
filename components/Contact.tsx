@@ -72,8 +72,9 @@ export default function Contact() {
               <p className="font-semibold tracking-wide text-[#e6bf6a]">
                 ECO WELLNESS SPA
               </p>
-              <p className="mt-1 text-white/80">Kaloor Kadavanthra</p>
-              <p className="text-white/80">Emmanuel Road, Kathrikadav</p>
+              <p className="mt-1 text-white/80">Emmanuel Ln, Jawahar Nagar</p>
+              <p className="text-white/80">Elamkulam, Kochi, Ernakulam</p>
+              <p className="text-white/80">Keralam 682017</p>
             </div>
 
             <div className="mt-6 text-sm leading-relaxed">
